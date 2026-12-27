@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score,ROC-AUC
+Decision Tree,0.736,0.502,0.807,0.619,0.83
+Logistic Regression,0.803,0.653,0.553,0.599,0.842
+Optimized Random Forest,0.707,0.47,0.818,0.597,0.824
+Random Forest,0.697,0.461,0.834,0.594,0.816
