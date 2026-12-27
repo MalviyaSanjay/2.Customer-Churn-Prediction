@@ -142,5 +142,5 @@ Open `Notebooks/Customer_Churn_Analysis.ipynb` and run the cells.
 
 **Sanjay Malviya**
 
-- GitHub: [MalviyaSanjay](https://github.com/MalviyaSanjay)
+- GitHub: [Sanjay Malviya](https://github.com/MalviyaSanjay)
 - LinkedIn: [Sanjay Malviya](https://www.linkedin.com/in/malviyasanjay)
